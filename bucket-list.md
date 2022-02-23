@@ -60,6 +60,10 @@ areas :
 		"showAsSelected": true
 	},
 	{
+		"id": "US-GA",
+		"showAsSelected": true
+	},
+	{
 		"id": "US-IA",
 		"showAsSelected": true
 	},
@@ -104,6 +108,10 @@ areas :
 		"showAsSelected": true
 	},
 	{
+		"id": "US-NC",
+		"showAsSelected": true
+	},
+	{
 		"id": "US-ND",
 		"showAsSelected": true
 	},
@@ -116,6 +124,10 @@ areas :
 		"showAsSelected": true
 	},
 	{
+		"id": "US-NJ",
+		"showAsSelected": true
+	},
+	{
 		"id": "US-NM",
 		"showAsSelected": true
 	},
@@ -124,11 +136,19 @@ areas :
 		"showAsSelected": true
 	},
 	{
+		"id": "US-NY",
+		"showAsSelected": true
+	},
+	{
 		"id": "US-OK",
 		"showAsSelected": true
 	},
 	{
 		"id": "US-OR",
+		"showAsSelected": true
+	},
+	{
+		"id": "US-PA",
 		"showAsSelected": true
 	},
 	{
@@ -184,6 +204,7 @@ rollOverOutlineColor : "#000000"
 }
 });
 </script>
+
 
 # Fitness
 1. ~~Run a 5k~~ (Dubuque Turkey Trot 2013)
