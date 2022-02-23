@@ -7,7 +7,7 @@ comments: true
 
 
 # Travel
-1. Visit all 50 States (35 out of 50)
+1. Visit all 50 States (40 out of 50)
 2. Visit all 7 Continents (3 out of 7)
 3. Visit the 7 Natural Wonders
 		-
@@ -226,6 +226,7 @@ rollOverOutlineColor : "#000000"
 1. Learn to code
 	- Python
 	- Java
-	- SQL
-	- PHP
+	- ~~SQL~~
 2. Become fluent in a foreign language
+3. ~~Get into an MBA Program~~ (Carlson MBA)
+4. Complete MBA
