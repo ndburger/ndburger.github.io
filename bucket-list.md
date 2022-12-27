@@ -76,7 +76,15 @@ areas :
 		"showAsSelected": true
 	},
 	{
+		"id": "US-IN",
+		"showAsSelected": true
+	},
+	{
 		"id": "US-KS",
+		"showAsSelected": true
+	},
+	{
+		"id": "US-KY",
 		"showAsSelected": true
 	},
 	{
@@ -157,6 +165,10 @@ areas :
 	},
 	{
 		"id": "US-SD",
+		"showAsSelected": true
+	},
+	{
+		"id": "US-SC",
 		"showAsSelected": true
 	},
 	{
