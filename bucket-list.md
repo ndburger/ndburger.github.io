@@ -7,7 +7,7 @@ comments: true
 
 
 # Travel
-1. Visit all 50 States (40 out of 50)
+1. Visit all 50 States (43 out of 50)
 2. Visit all 7 Continents (3 out of 7)
 3. Visit the 7 Natural Wonders
 		-
