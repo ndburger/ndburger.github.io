@@ -240,5 +240,5 @@ rollOverOutlineColor : "#000000"
 	- Java
 	- ~~SQL~~
 2. Become fluent in a foreign language
-3. ~~Get into an MBA Program~~ (Carlson MBA)
+3. ~~Get into an MBA Program~~ (Booth MBA)
 4. Complete MBA
