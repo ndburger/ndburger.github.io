@@ -134,3 +134,22 @@
     );
   }
 })();
+
+// ---------- Scroll progress bar + active nav section ----------
+(function () {
+  var bar = document.createElement('div');
+  bar.className = 'scroll-progress';
+  document.body.appendChild(bar);
+  var links = document.querySelectorAll('.nav-links a[href^="#"]');
+  var targets = [];
+  links.forEach(function (a) { var el = document.querySelector(a.getAttribute('href')); if (el) targets.push([a, el]); });
+  function onScroll() {
+    var h = document.documentElement;
+    bar.style.width = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight) * 100) + '%';
+    var y = h.scrollTop + 120, current = null;
+    targets.forEach(function (p) { if (p[1].offsetTop <= y) current = p[0]; });
+    links.forEach(function (a) { a.classList.toggle('active', a === current); });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
