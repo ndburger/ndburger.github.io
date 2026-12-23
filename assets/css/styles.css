@@ -870,14 +870,12 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .posts span { font-size: var(--font-size-sm); color: var(--color-text); white-space: nowrap; }
 
 .off { background: var(--color-primary); color: var(--color-off-white); border: 0; }
-.off h2, .off blockquote { color: var(--color-cream); }
+.off h2 { color: var(--color-cream); }
 .off a { color: var(--color-cream); }
 .off-grid { display: grid; gap: var(--space-2xl) var(--space-xl); }
 .off figure img { width: 100%; object-fit: cover; border-radius: var(--radius-sm); }
 .off figcaption { font-size: 0.95rem; margin-top: var(--space-md); }
 .off .wide img { aspect-ratio: 16 / 9; object-position: 50% 80%; }
-.off .tall img { aspect-ratio: 4 / 5; object-position: 40% 20%; }
-.off blockquote { font-family: var(--font-heading); font-size: 1.3rem; line-height: 1.4; margin-top: var(--space-md); }
 .off-list p { max-width: 34rem; margin-bottom: var(--space-md); }
 .off-list h3 { color: var(--color-cream); font-size: 1.6rem; margin-bottom: var(--space-sm); }
 
@@ -915,10 +913,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
   .intro .wrap { grid-template-columns: 1fr 300px; }
   .job { grid-template-columns: 220px 1fr; }
   .exp-grid { grid-template-columns: 1fr 280px; }
-  .off-grid { grid-template-columns: repeat(6, 1fr); }
-  .off .wide { grid-column: 1 / -1; }
-  .off .tall { grid-column: span 2; }
-  .off-list { grid-column: span 2; }
+  .off-grid { grid-template-columns: 3fr 2fr; align-items: center; }
   .goals { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 480px) { .posts a { grid-template-columns: 1fr; gap: 4px; } }
