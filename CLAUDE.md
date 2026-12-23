@@ -9,7 +9,7 @@
 - **What:** Nate's personal website and product management blog, hosted on GitHub Pages.
 - **Primary goals:** PM blog, resume showcase, SEO optimization, AI portfolio.
 - **Stack:** Static HTML/CSS/JS — no build tools, no frameworks. Served directly by GitHub Pages.
-- **Repo:** `ndburger/testt`
+- **Repo:** `ndburger/ndburger.github.io`
 
 ---
 

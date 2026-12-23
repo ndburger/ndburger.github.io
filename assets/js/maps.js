@@ -1,6 +1,6 @@
 // Impossible List maps: self-hosted d3-geo + topojson, no third-party requests.
 (function () {
-  var US_VISITED = ["Alabama","Arizona","Arkansas","California","Colorado","Delaware","Florida","Georgia","Idaho","Illinois","Indiana","Iowa","Kansas","Kentucky","Maine","Maryland","Massachusetts","Minnesota","Mississippi","Missouri","Montana","Nebraska","Nevada","New Hampshire","New Jersey","New Mexico","New York","North Carolina","North Dakota","Oklahoma","Oregon","Pennsylvania","Rhode Island","South Carolina","South Dakota","Tennessee","Texas","Utah","Virginia","Washington","West Virginia","Wisconsin","Wyoming"];
+  var US_VISITED = ["Alabama","Arizona","Arkansas","California","Colorado","Delaware","Florida","Georgia","Idaho","Illinois","Indiana","Iowa","Kansas","Kentucky","Maine","Maryland","Massachusetts","Minnesota","Mississippi","Missouri","Montana","Nebraska","Nevada","New Hampshire","New Jersey","New Mexico","New York","North Carolina","North Dakota","Ohio","Oklahoma","Oregon","Pennsylvania","Rhode Island","South Carolina","South Dakota","Tennessee","Texas","Utah","Virginia","Washington","West Virginia","Wisconsin","Wyoming"];
   // England and Scotland both sit inside the "United Kingdom" shape on this map.
   var WORLD_VISITED = { "United Kingdom": "England & Scotland", "Ireland": "Ireland", "Iceland": "Iceland", "Czechia": "Czech Republic", "Germany": "Germany", "Netherlands": "Netherlands", "Australia": "Australia", "New Zealand": "New Zealand", "Canada": "Canada", "United States of America": "United States" };
 

@@ -42,10 +42,10 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
 
   <!-- Styles -->
-  <link rel="stylesheet" href="../assets/css/styles.css">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=2">
 </head>
 <body>
 
@@ -62,10 +62,11 @@
       </a>
 
       <nav class="nav-links" role="navigation" aria-label="Main navigation">
-        <a href="../#about">About</a>
-        <a href="../#experience">Resume</a>
-        <a href="./" class="active">Blog</a>
+        <a href="../#work">Work</a>
+        <a href="../#experience">Experience</a>
+        <a href="../blog/" class="active" aria-current="page">Writing</a>
         <a href="../impossible-list/">Impossible List</a>
+        <a href="../#contact">Contact</a>
       </nav>
 
       <div class="header-actions">
@@ -79,32 +80,34 @@
   </header>
 
   <nav class="mobile-nav" role="navigation" aria-label="Mobile navigation">
-    <a href="../#about">About</a>
-    <a href="../#experience">Resume</a>
-    <a href="./">Blog</a>
+    <a href="../#work">Work</a>
+    <a href="../#experience">Experience</a>
+    <a href="../blog/" class="active" aria-current="page">Writing</a>
+    <a href="../impossible-list/">Impossible List</a>
+    <a href="../#contact">Contact</a>
   </nav>
 
   <main>
     <div class="container">
-      <div class="blog-index-header fade-in">
-        <h1>Blog</h1>
-        <p>Insights on product management, AI tools, and building products in the warehouse tech space.</p>
+      <div class="blog-index-header">
+        <h1>Writing</h1>
+        <p>Notes from work: product management, warehouse software and AI tools.</p>
       </div>
 
-      <div class="blog-index-grid stagger">
-        <article class="blog-card fade-in" style="--i: 0">
+      <div class="blog-index-grid">
+        <article class="blog-card" style="--i: 0">
           <h3><a href="build-vs-buy-ai-product-decisions.html">Build vs. Buy for AI Products: A PM's Decision Framework</a></h3>
           <p class="blog-card-excerpt">A practical build-versus-buy framework for AI product management.</p>
           <a href="build-vs-buy-ai-product-decisions.html" class="blog-card-link">Read more</a>
         </article>
 
-        <article class="blog-card fade-in" style="--i: 1">
+        <article class="blog-card" style="--i: 1">
           <h3><a href="wms-product-management-prioritization.html">WMS Product Management: Prioritize by Operational Impact</a></h3>
           <p class="blog-card-excerpt">Prioritizing warehouse management system work by operational impact.</p>
           <a href="wms-product-management-prioritization.html" class="blog-card-link">Read more</a>
         </article>
 
-        <article class="blog-card fade-in" style="--i: 2">
+        <article class="blog-card" style="--i: 2">
           <h3><a href="agile-teams-organized-by-product.html">Organizing Agile Teams by Product, Not Project</a></h3>
           <p class="blog-card-excerpt">Aligning Agile teams by product rather than project.</p>
           <a href="agile-teams-organized-by-product.html" class="blog-card-link">Read more</a>
@@ -125,9 +128,11 @@
           </svg>
         </div>
         <nav class="footer-links" aria-label="Footer navigation">
-          <a href="../#about">About</a>
-          <a href="../#experience">Resume</a>
-          <a href="./">Blog</a>
+          <a href="../#work">Work</a>
+          <a href="../#experience">Experience</a>
+          <a href="../blog/">Writing</a>
+          <a href="../impossible-list/">Impossible List</a>
+          <a href="../#contact">Contact</a>
         </nav>
         <p class="footer-copy">&copy; 2026 Nate Burger.</p>
       </div>
@@ -138,6 +143,6 @@
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
   </button>
 
-  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/main.js?v=2"></script>
 </body>
 </html>
