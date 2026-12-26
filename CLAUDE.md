@@ -241,6 +241,6 @@ Every page **must** include:
 - Rewrote `styles.css` from `STYLE_GUIDE.md`; removed leftovers from older designs. New fonts, palette, green hero, sage alternate sections, contact buttons.
 - Headings and post titles are in sentence case. Wording is unchanged.
 - Branded the 404 page and regenerated `og-image.png` in the new fonts and colors.
-- Homepage welcome changed to "Supply chains are complicated. The software shouldn't be." Position Nate around **supply chain tech**, not just warehouses.
+- Homepage welcome changed to "Supply chains are complicated. The tech shouldn't be." Position Nate around **supply chain tech**, not just warehouses.
 - SEO: Person/ProfilePage structured data, shorter titles that include Nate's name, bylines, corrected sitemap dates, `noindex` on the post template. A Chicago actor shares Nate's name, so keep "senior product manager", "Logiwa" and "supply chain" next to it.
 - "Nearly a decade" is based on the resume starting February 2017; it can become "a decade" from February 2027.
