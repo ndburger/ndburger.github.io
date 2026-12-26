@@ -202,20 +202,9 @@ h3 {
   color: var(--color-primary);
 }
 
-.logo svg {
-  height: 40px;
-  width: auto;
-}
-
-/* Logo uses currentColor for both stroke (arc) and fill (text, bottom bun),
-   so switching the header theme only needs to change `color`. */
-.logo {
-  transition: color var(--transition-base);
-}
-
-.site-header.header-dark .logo,
-.site-header.header-dark .logo:hover {
-  color: var(--color-cream);
+.logo img {
+  width: 64px;
+  height: auto;
 }
 
 .nav-links {
@@ -678,9 +667,9 @@ h3 {
   margin-bottom: var(--space-sm);
 }
 
-.footer-logo svg {
-  height: 32px;
-  width: auto;
+.footer-logo img {
+  width: 64px;
+  height: auto;
 }
 
 .footer-links {

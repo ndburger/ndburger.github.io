@@ -216,7 +216,7 @@ Every page **must** include:
 
 ### Planned
 
-- [ ] Favicon
+- [x] Favicon
 - [ ] Professional headshot (replace placeholder)
 - [ ] Real project screenshots for AI showcase cards
 - [ ] Resume PDF download (replace placeholder link)
@@ -265,3 +265,9 @@ Every page **must** include:
 - **Resume** — Replaced placeholder with real experience/education from Nate's resume PDF. Phone and email intentionally not published.
 - **Headshot** — Added `assets/images/nate-burger-headshot.jpg` to hero.
 - **Blog** — Replaced the three AI-written posts with posts grounded only in resume facts: `build-vs-buy-ai-product-decisions`, `wms-product-management-prioritization`, `agile-teams-organized-by-product`. Specific claims come from the resume; advice sections are general guidance and need Nate's review. Posts have no publish dates yet.
+
+### 2026-12-26 — New logo
+
+- **This repo is the live site** (`master`; nateburger.com goes here). `ndburger/testt` is an older copy.
+- **Logo files** — Final set in `assets/images/logo/`. Use as they are: green initials in the header, cream initials in the footer, favicon file for the browser tab, `apple-touch-icon.png` for phone home screens.
+- **Cache** — Stylesheet links carry `?v=4`; bump it when the CSS changes.
