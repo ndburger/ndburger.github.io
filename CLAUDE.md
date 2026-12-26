@@ -26,7 +26,7 @@
 │   └── agile-teams-organized-by-product.html # Post: Agile teams by product, not project
 ├── assets/
 │   ├── css/
-│   │   └── styles.css                      # All styles — mobile-first, dark mode default
+│   │   └── styles.css                      # All styles — implements STYLE_GUIDE.md
 │   ├── js/
 │   │   └── main.js                         # Theme toggle, mobile nav, scroll animations
 │   └── images/                             # All images — use descriptive filenames for SEO
@@ -40,48 +40,12 @@
 
 ## Design System
 
-### Color Palette
+**Follow `STYLE_GUIDE.md`** (Nate's brand guide) for logo use, colors, type and components. `assets/css/styles.css` implements it with the same variable names (`--green`, `--dark-green`, `--cream`, `--sage`, `--muted`, `--muted-light`). There is no dark mode.
 
-| Token                    | Dark Mode (default)            | Light Mode                     | Usage                    |
-|--------------------------|-------------------------------|-------------------------------|--------------------------|
-| `--color-bg`             | `#0a0f1c` (deep navy)         | `#ffffff`                      | Page background          |
-| `--color-surface`        | `#111827`                      | `#f8fafc`                      | Card / section background|
-| `--color-surface-raised` | `#1a2332`                      | `#f1f5f9`                      | Elevated surface         |
-| `--color-text`           | `#f1f5f9`                      | `#0f172a`                      | Primary body text        |
-| `--color-text-muted`     | `#94a3b8`                      | `#475569`                      | Secondary / subtle text  |
-| `--color-primary`        | `#3b82f6` (blue)               | `#2563eb`                      | Links, buttons, accents  |
-| `--color-primary-hover`  | `#60a5fa`                      | `#1d4ed8`                      | Hover state for primary  |
-| `--color-primary-subtle` | `rgba(59, 130, 246, 0.12)`     | `rgba(37, 99, 235, 0.08)`     | Subtle primary background|
-| `--color-border`         | `#1e293b`                      | `#e2e8f0`                      | Borders and dividers     |
-| `--color-accent`         | `#a78bfa` (purple)             | `#7c3aed`                      | Gradient accent          |
-| `--color-success`        | `#34d399`                      | `#059669`                      | Status indicators        |
-| `--color-code-bg`        | `#1e293b`                      | `#f1f5f9`                      | Code block background    |
-
-### Typography
-
-- **Font stack:** `'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif`
-- **Monospace:** `'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, monospace`
-- **Base font size:** 16px (1rem)
-- **Line height:** 1.6 (body), 1.2 (headings), 1.8 (loose / blog content)
-- **Font scale:** sm: 0.875rem, base: 1rem, lg: 1.125rem, xl: 1.25rem, 2xl: 1.5rem, 3xl: 2rem, 4xl: 2.5rem, 5xl: 3.25rem
-- **Font weights used:** 400 (regular), 500 (medium), 600 (semibold), 700 (bold), 800 (extra-bold)
-
-### Spacing & Sizing
-
-- **Container max-width:** 1200px
-- **Content max-width:** 720px (blog post body)
-- **Header height:** 72px
-- **Spacing scale:** xs: 0.25rem, sm: 0.5rem, md: 1rem, lg: 1.5rem, xl: 2rem, 2xl: 3rem, 3xl: 4rem, 4xl: 6rem
-- **Border radius:** sm: 6px, md: 10px, lg: 16px
-- **Transitions:** fast: 150ms, base: 250ms, slow: 400ms
-
-### Dark Mode / Light Mode
-
-- **Default theme:** Dark mode
-- Theme toggle via JavaScript; preference stored in `localStorage` under key `theme`.
-- CSS uses custom properties scoped under `:root` (dark default) and `[data-theme="light"]` override.
-- Variable names follow the pattern `--color-*` as listed above.
-- Responsive breakpoints: 640px, 768px, 1024px, 1200px
+- Headings: Gloock, sentence case, 24px or larger, weight 400 only. Everything else: Instrument Sans 400/500/600.
+- Sections alternate cream and sage (`.band` / `.band.alt`); green is the home hero, dark green is the footer.
+- Hairlines and unvisited map areas use `--muted-light`. Do not add colors, gradients or heavy shadows.
+- Blog post headings are slightly smaller than the guide's maximums so long titles fit the reading column.
 
 ---
 
@@ -270,4 +234,13 @@ Every page **must** include:
 
 - **This repo is the live site** (`master`; nateburger.com goes here). `ndburger/testt` is an older copy.
 - **Logo files** — Final set in `assets/images/logo/`. Use as they are: green initials in the header, cream initials in the footer, favicon file for the browser tab, `apple-touch-icon.png` for phone home screens.
-- **Cache** — Stylesheet links carry `?v=4`; bump it when the CSS changes.
+- **Cache** — Stylesheet links carry `?v=5`; bump it when the CSS changes.
+
+### 2026-12-26 — Style guide applied
+
+- Rewrote `styles.css` from `STYLE_GUIDE.md`; removed leftovers from older designs. New fonts, palette, green hero, sage alternate sections, contact buttons.
+- Headings and post titles are in sentence case. Wording is unchanged.
+- Branded the 404 page and regenerated `og-image.png` in the new fonts and colors.
+- Homepage welcome changed to "Supply chains are complicated. The tech shouldn't be." Position Nate around **supply chain tech**, not just warehouses.
+- SEO: Person/ProfilePage structured data, shorter titles that include Nate's name, bylines, corrected sitemap dates, `noindex` on the post template. A Chicago actor shares Nate's name, so keep "senior product manager", "Logiwa" and "supply chain" next to it.
+- "Nearly a decade" is based on the resume starting February 2017; it can become "a decade" from February 2027.

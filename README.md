@@ -19,7 +19,7 @@ A static personal website and product management blog, built with HTML, CSS, and
 │   └── agile-teams-organized-by-product.html
 ├── assets/
 │   ├── css/
-│   │   └── styles.css          # All styles — mobile-first, dark mode default
+│   │   └── styles.css          # All styles — implements STYLE_GUIDE.md
 │   ├── js/
 │   │   └── main.js             # Theme toggle, mobile nav, scroll animations
 │   └── images/                 # All images (use descriptive filenames)
@@ -63,7 +63,7 @@ A static personal website and product management blog, built with HTML, CSS, and
 
 ## Design
 
-- Dark mode default with light mode toggle
+- Brand rules in `STYLE_GUIDE.md`
 - Color palette: deep navy (#0a0f1c), white text (#f1f5f9), blue accent (#3b82f6)
 - Smooth scroll navigation with sticky header
 - Scroll-triggered fade-in animations via IntersectionObserver
