@@ -6,42 +6,86 @@
 
   <!-- Primary Meta -->
   <title>Nate Burger, Senior Product Manager in Chicago</title>
-  <meta name="description" content="Nate Burger is a senior product manager in Chicago working on warehouse software. Work, experience, writing and an Impossible List.">
+  <meta name="description" content="Nate Burger is a senior product manager in Chicago working on supply chain tech at Logiwa. See his work, experience and writing.">
   <meta name="author" content="Nate Burger">
   <link rel="canonical" href="https://ndburger.github.io/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Nate Burger, Senior Product Manager">
-  <meta property="og:description" content="Nate Burger is a senior product manager in Chicago working on warehouse software. Work, experience, writing and an Impossible List.">
+  <meta property="og:title" content="Nate Burger, Senior Product Manager in Chicago">
+  <meta property="og:description" content="Nate Burger is a senior product manager in Chicago working on supply chain tech at Logiwa. See his work, experience and writing.">
   <meta property="og:url" content="https://ndburger.github.io/">
   <meta property="og:image" content="https://ndburger.github.io/assets/images/og-image.png">
   <meta property="og:site_name" content="Nate Burger">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Nate Burger, Senior Product Manager">
-  <meta name="twitter:description" content="Nate Burger is a senior product manager in Chicago working on warehouse software. Work, experience, writing and an Impossible List.">
+  <meta name="twitter:title" content="Nate Burger, Senior Product Manager in Chicago">
+  <meta name="twitter:description" content="Nate Burger is a senior product manager in Chicago working on supply chain tech at Logiwa. See his work, experience and writing.">
   <meta name="twitter:image" content="https://ndburger.github.io/assets/images/og-image.png">
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Nate Burger",
-    "url": "https://ndburger.github.io/",
-    "jobTitle": "Senior Product Manager",
-    "description": "Senior product manager working on warehouse software.",
-    "knowsAbout": [
-      "Product Management",
-      "AI Product Management",
-      "Warehouse Management Systems",
-      "Workflow Automation",
-      "PRD Writing",
-      "Business Requirements Analysis"
-    ],
-    "sameAs": ["https://www.linkedin.com/in/burgernate", "https://github.com/ndburger"]
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://ndburger.github.io/#website",
+        "name": "Nate Burger",
+        "url": "https://ndburger.github.io/"
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://ndburger.github.io/#profile",
+        "url": "https://ndburger.github.io/",
+        "name": "Nate Burger, Senior Product Manager in Chicago",
+        "isPartOf": {
+          "@id": "https://ndburger.github.io/#website"
+        },
+        "mainEntity": {
+          "@id": "https://ndburger.github.io/#nate"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://ndburger.github.io/#nate",
+        "name": "Nate Burger",
+        "url": "https://ndburger.github.io/",
+        "image": "https://ndburger.github.io/assets/images/nate-burger-headshot.jpg",
+        "jobTitle": "Senior Product Manager",
+        "description": "Senior product manager working on supply chain tech.",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Logiwa"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Chicago Booth School of Business"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Iowa State University"
+          }
+        ],
+        "homeLocation": {
+          "@type": "City",
+          "name": "Chicago"
+        },
+        "knowsAbout": [
+          "Supply Chain Technology",
+          "Product Management",
+          "AI Product Management",
+          "Warehouse Management Systems",
+          "Logistics"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/burgernate",
+          "https://github.com/ndburger"
+        ]
+      }
+    ]
   }
   </script>
 
@@ -97,12 +141,12 @@
     <section class="intro" id="about">
       <div class="wrap">
         <div>
-          <h1>I make warehouse software less terrifying.</h1>
-          <p>I'm Nate Burger, a senior product manager at Logiwa in Chicago. I've spent most of my career since 2017 in logistics and the software that runs it.</p>
+          <h1>Supply chains are complicated. The software shouldn't be.</h1>
+          <p>I'm Nate Burger, a senior product manager at Logiwa in Chicago. I've spent nearly a decade in supply chain tech, across trucking, e-commerce fulfillment and warehousing.</p>
           <p>Outside of work, I'm slowly working through my <a href="impossible-list/">Impossible List</a>.</p>
           <div class="text-links">
             <a href="#work">See my work</a>
-            <a href="https://www.linkedin.com/in/burgernate">LinkedIn</a>
+            <a rel="me" href="https://www.linkedin.com/in/burgernate">LinkedIn</a>
           </div>
         </div>
         <img src="assets/images/nate-burger-headshot.jpg" alt="Nate Burger smiling in a navy blazer on a Chicago street" width="640" height="640" fetchpriority="high">
@@ -254,8 +298,8 @@
         <h2>Get in touch</h2>
         <p>LinkedIn is the easiest way to reach me.</p>
         <div class="buttons">
-          <a class="btn btn-primary" href="https://www.linkedin.com/in/burgernate">Message me on LinkedIn</a>
-          <a class="btn btn-secondary" href="https://github.com/ndburger">GitHub</a>
+          <a class="btn btn-primary" rel="me" href="https://www.linkedin.com/in/burgernate">Message me on LinkedIn</a>
+          <a class="btn btn-secondary" rel="me" href="https://github.com/ndburger">GitHub</a>
         </div>
       </div>
     </section>
